@@ -1,0 +1,102 @@
+.process-instances-container {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.process-instances-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.process-instances-header h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.instance-count {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.process-instances-table {
+  overflow-x: auto;
+}
+
+.process-instances-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.process-instances-table thead {
+  background-color: #f9fafb;
+}
+
+.process-instances-table th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.process-instances-table td {
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: #1f2937;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.process-instances-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.merchant-id {
+  font-weight: 600;
+  color: #1f2937;
+  font-family: 'Courier New', monospace;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.tasks-count {
+  font-weight: 600;
+  color: #3b82f6;
+}
+
+.started-time {
+  color: #6b7280;
+  font-size: 0.8125rem;
+}
+
+.empty-state,
+.loading-state,
+.error-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #6b7280;
+}
+
+.empty-state-hint {
+  font-size: 0.875rem;
+  color: #9ca3af;
+  margin-top: 0.5rem;
+}
+
+.error-state {
+  color: #ef4444;
+}
+
